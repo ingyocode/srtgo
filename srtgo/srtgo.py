@@ -171,7 +171,9 @@ def srtgo(debug=False):
         if choice == -1:
             break
 
-        if choice in {1, 2, 3, 6, 7}:
+        if choice == 1:
+            rail_type = "KTX"
+        elif choice in {2, 3, 6, 7}:
             rail_type = inquirer.list_input(
                 message="열차 선택 (↕:이동, Enter: 선택, Ctrl-C: 취소)",
                 choices=RAIL_CHOICES,
