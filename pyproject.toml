@@ -20,7 +20,7 @@ dependencies = [
     "requests",
     "inquirer>=3.4",
     "keyring",
-    "pykorail>=0.6.0,<0.7.0",
+    "korail-py-SDK>=0.1.2,<0.2.0",
     "prompt_toolkit>=3",
     "python-telegram-bot",
     "termcolor"
