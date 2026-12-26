@@ -20,10 +20,11 @@ dependencies = [
     "requests",
     "inquirer>=3.4",
     "keyring",
-    "korail-py-SDK>=0.1.2,<0.2.0",
+    "korail-py-SDK>=0.1.4,<0.2.0",
     "prompt_toolkit>=3",
     "python-telegram-bot",
-    "termcolor"
+    "termcolor",
+    "tzdata; sys_platform == 'win32'"
 ]
 dynamic = ["version"]
 [tool.setuptools_scm]
